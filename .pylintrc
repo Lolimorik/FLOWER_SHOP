@@ -1,0 +1,22 @@
+[MASTER]
+init-hook='import sys; sys.path.append(".")'
+
+[MESSAGES CONTROL]
+# Отключу только те проверки, которые конфликтуют с FastAPI
+disable=
+    missing-module-docstring,
+    missing-class-docstring,
+    too-few-public-methods,
+    relative-beyond-top-level,
+    import-error,
+    wrong-import-position
+
+[FORMAT]
+max-line-length=120
+indent-string='    '
+
+[DESIGN]
+min-public-methods=0
+
+[BASIC]
+good-names=i,j,k,ex,Run,_,id,db

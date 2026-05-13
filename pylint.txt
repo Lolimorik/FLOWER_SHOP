@@ -1,0 +1,156 @@
+************* Module database
+app/database.py:15:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module main
+app/main.py:26:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module routers.auth
+app/routers/auth.py:33:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/auth.py:59:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/auth.py:88:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/auth.py:97:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/auth.py:6:0: C0411: standard import "datetime.timedelta" should be placed before third party imports "fastapi.APIRouter", "fastapi.security.OAuth2PasswordRequestForm", "sqlalchemy.orm.Session" (wrong-import-order)
+************* Module routers
+app/routers/__init__.py:5:0: W0105: String statement has no effect (pointless-string-statement)
+************* Module routers.orders
+app/routers/orders.py:18:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/orders.py:22:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/orders.py:41:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/orders.py:44:4: W0613: Unused argument 'current_user' (unused-argument)
+app/routers/orders.py:85:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/orders.py:96:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/orders.py:6:0: C0411: standard import "typing.List" should be placed before third party imports "fastapi.APIRouter", "sqlalchemy.orm.Session", "sqlalchemy.orm.joinedload" (wrong-import-order)
+************* Module routers.work_schedules
+app/routers/work_schedules.py:13:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/work_schedules.py:17:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/work_schedules.py:24:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/work_schedules.py:32:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/work_schedules.py:43:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/work_schedules.py:5:0: C0411: standard import "typing.List" should be placed before third party imports "fastapi.APIRouter", "sqlalchemy.orm.Session" (wrong-import-order)
+************* Module routers.florists
+app/routers/florists.py:19:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/florists.py:28:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/florists.py:42:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/florists.py:55:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/florists.py:71:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/florists.py:5:0: C0411: standard import "typing.List" should be placed before third party imports "fastapi.APIRouter", "sqlalchemy.orm.Session" (wrong-import-order)
+************* Module routers.business
+app/routers/business.py:91:4: W0613: Unused argument 'current_user' (unused-argument)
+app/routers/business.py:108:13: W0612: Unused variable 'score' (unused-variable)
+app/routers/business.py:125:4: W0612: Unused variable 'available_florists' (unused-variable)
+app/routers/business.py:155:4: W0621: Redefining name 'get_day_of_week_ru' from outer scope (line 9) (redefined-outer-name)
+app/routers/business.py:153:4: C0415: Import outside toplevel (models.florist.Florist) (import-outside-toplevel)
+app/routers/business.py:154:4: C0415: Import outside toplevel (models.work_schedule.WorkSchedule) (import-outside-toplevel)
+app/routers/business.py:155:4: C0415: Import outside toplevel (services.florist_assignment.get_day_of_week_ru) (import-outside-toplevel)
+app/routers/business.py:169:4: R1705: Unnecessary "else" after "return", remove the "else" and de-indent the code inside it (no-else-return)
+app/routers/business.py:148:4: W0613: Unused argument 'current_user' (unused-argument)
+app/routers/business.py:6:0: C0411: standard import "typing.Optional" should be placed before third party imports "fastapi.APIRouter", "sqlalchemy.orm.Session", "pydantic.BaseModel" (wrong-import-order)
+app/routers/business.py:7:0: C0411: standard import "datetime.datetime" should be placed before third party imports "fastapi.APIRouter", "sqlalchemy.orm.Session", "pydantic.BaseModel" (wrong-import-order)
+************* Module routers.suppliers
+app/routers/suppliers.py:18:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/suppliers.py:28:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/suppliers.py:41:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/suppliers.py:54:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/suppliers.py:73:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/suppliers.py:73:0: R1711: Useless return at end of function or method (useless-return)
+app/routers/suppliers.py:5:0: C0411: standard import "typing.List" should be placed before third party imports "fastapi.APIRouter", "sqlalchemy.orm.Session" (wrong-import-order)
+************* Module routers.customers
+app/routers/customers.py:18:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/customers.py:27:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/customers.py:40:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/customers.py:53:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/customers.py:69:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/customers.py:5:0: C0411: standard import "typing.List" should be placed before third party imports "fastapi.APIRouter", "sqlalchemy.orm.Session" (wrong-import-order)
+************* Module routers.flowers
+app/routers/flowers.py:19:0: C0301: Line too long (202/120) (line-too-long)
+app/routers/flowers.py:39:0: C0301: Line too long (126/120) (line-too-long)
+app/routers/flowers.py:61:0: C0301: Line too long (201/120) (line-too-long)
+app/routers/flowers.py:113:0: R1711: Useless return at end of function or method (useless-return)
+app/routers/flowers.py:5:0: C0411: standard import "typing.List" should be placed before third party imports "fastapi.APIRouter", "sqlalchemy.orm.Session" (wrong-import-order)
+************* Module routers.supplies
+app/routers/supplies.py:13:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/supplies.py:17:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/supplies.py:24:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/supplies.py:32:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/supplies.py:43:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/routers/supplies.py:5:0: C0411: standard import "typing.List" should be placed before third party imports "fastapi.APIRouter", "sqlalchemy.orm.Session" (wrong-import-order)
+************* Module tests.conftest
+app/tests/conftest.py:24:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/conftest.py:34:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/conftest.py:43:15: W0621: Redefining name 'client' from outer scope (line 34) (redefined-outer-name)
+app/tests/conftest.py:60:17: W0621: Redefining name 'auth_token' from outer scope (line 43) (redefined-outer-name)
+app/tests/conftest.py:65:19: W0621: Redefining name 'client' from outer scope (line 34) (redefined-outer-name)
+app/tests/conftest.py:77:18: W0621: Redefining name 'client' from outer scope (line 34) (redefined-outer-name)
+app/tests/conftest.py:89:20: W0621: Redefining name 'client' from outer scope (line 34) (redefined-outer-name)
+app/tests/conftest.py:4:0: C0411: standard import "sys" should be placed before third party import "pytest" (wrong-import-order)
+app/tests/conftest.py:5:0: C0411: standard import "os" should be placed before third party import "pytest" (wrong-import-order)
+************* Module tests.test_auth
+app/tests/test_auth.py:3:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/test_auth.py:15:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/test_auth.py:31:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/test_auth.py:31:23: W0613: Unused argument 'client' (unused-argument)
+app/tests/test_auth.py:35:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/test_auth.py:49:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/test_auth.py:53:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module tests.test_crud
+app/tests/test_crud.py:3:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/test_crud.py:3:31: W0613: Unused argument 'auth_headers' (unused-argument)
+app/tests/test_crud.py:15:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/test_crud.py:15:29: W0613: Unused argument 'sample_flower' (unused-argument)
+app/tests/test_crud.py:22:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/test_crud.py:28:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/test_crud.py:39:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/test_crud.py:48:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/test_crud.py:65:0: E0102: function already defined line 48 (function-redefined)
+************* Module tests.test_business
+app/tests/test_business.py:3:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/test_business.py:20:11: C0121: Comparison 'data['success'] == True' should be 'data['success'] is True' if checking for the singleton value True, or 'data['success']' if testing for truthiness (singleton-comparison)
+app/tests/test_business.py:25:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/test_business.py:34:11: C0121: Comparison 'data['success'] == False' should be 'data['success'] is False' if checking for the singleton value False, or 'not data['success']' if testing for falsiness (singleton-comparison)
+app/tests/test_business.py:37:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/test_business.py:74:11: C0121: Comparison 'data['success'] == True' should be 'data['success'] is True' if checking for the singleton value True, or 'data['success']' if testing for truthiness (singleton-comparison)
+app/tests/test_business.py:79:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/tests/test_business.py:95:11: C0121: Comparison 'data['available'] == True' should be 'data['available'] is True' if checking for the singleton value True, or 'data['available']' if testing for truthiness (singleton-comparison)
+app/tests/test_business.py:104:11: C0121: Comparison 'data['available'] == False' should be 'data['available'] is False' if checking for the singleton value False, or 'not data['available']' if testing for falsiness (singleton-comparison)
+************* Module models.order
+app/models/order.py:6:0: C0411: standard import "datetime.datetime" should be placed before third party imports "sqlalchemy.Column", "sqlalchemy.orm.relationship" and local import "database.Base" (wrong-import-order)
+************* Module models.supply
+app/models/supply.py:6:0: C0411: standard import "datetime.datetime" should be placed before third party imports "sqlalchemy.Column", "sqlalchemy.orm.relationship" and local import "database.Base" (wrong-import-order)
+************* Module schemas.user
+app/schemas/user.py:4:0: C0411: standard import "typing.Optional" should be placed before third party import "pydantic.BaseModel" (wrong-import-order)
+app/schemas/user.py:3:0: W0611: Unused EmailStr imported from pydantic (unused-import)
+************* Module schemas.order
+app/schemas/order.py:4:0: C0411: standard import "typing.Optional" should be placed before third party import "pydantic.BaseModel" (wrong-import-order)
+app/schemas/order.py:5:0: C0411: standard import "datetime.datetime" should be placed before third party import "pydantic.BaseModel" (wrong-import-order)
+************* Module schemas.florist
+app/schemas/florist.py:4:0: C0411: standard import "typing.Optional" should be placed before third party import "pydantic.BaseModel" (wrong-import-order)
+app/schemas/florist.py:5:0: C0411: standard import "datetime.date" should be placed before third party import "pydantic.BaseModel" (wrong-import-order)
+************* Module schemas.supply
+app/schemas/supply.py:4:0: C0411: standard import "typing.Optional" should be placed before third party import "pydantic.BaseModel" (wrong-import-order)
+app/schemas/supply.py:5:0: C0411: standard import "datetime.datetime" should be placed before third party import "pydantic.BaseModel" (wrong-import-order)
+************* Module schemas.work_schedule
+app/schemas/work_schedule.py:4:0: C0411: standard import "typing.Optional" should be placed before third party import "pydantic.BaseModel" (wrong-import-order)
+app/schemas/work_schedule.py:5:0: C0411: standard import "datetime.time" should be placed before third party import "pydantic.BaseModel" (wrong-import-order)
+************* Module schemas.customer
+app/schemas/customer.py:4:0: C0411: standard import "typing.Optional" should be placed before third party import "pydantic.BaseModel" (wrong-import-order)
+************* Module schemas.supplier
+app/schemas/supplier.py:4:0: C0411: standard import "typing.Optional" should be placed before third party import "pydantic.BaseModel" (wrong-import-order)
+app/schemas/supplier.py:3:0: W0611: Unused EmailStr imported from pydantic (unused-import)
+************* Module schemas.order_item
+app/schemas/order_item.py:4:0: C0411: standard import "typing.Optional" should be placed before third party import "pydantic.BaseModel" (wrong-import-order)
+app/schemas/order_item.py:4:0: W0611: Unused Optional imported from typing (unused-import)
+************* Module schemas.flower
+app/schemas/flower.py:4:0: C0411: standard import "typing.Optional" should be placed before third party import "pydantic.BaseModel" (wrong-import-order)
+************* Module services.auth
+app/services/auth.py:17:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/services/auth.py:20:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/services/auth.py:23:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/services/auth.py:33:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/services/auth.py:36:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/services/auth.py:39:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/services/auth.py:47:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/services/auth.py:59:0: C0116: Missing function or method docstring (missing-function-docstring)
+app/services/auth.py:74:8: W0707: Consider explicitly re-raising using 'except JWTError as exc' and 'raise credentials_exception from exc' (raise-missing-from)
+app/services/auth.py:81:0: C0116: Missing function or method docstring (missing-function-docstring)
+
+------------------------------------------------------------------
+Your code has been rated at 8.63/10 (previous run: 8.61/10, +0.01)
+

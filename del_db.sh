@@ -1,0 +1,1 @@
+sqlite3 flower_shop.db "DELETE FROM order_items; DELETE FROM orders; DELETE FROM supplies; DELETE FROM work_schedules; DELETE FROM customers; DELETE FROM flowers; DELETE FROM florists; DELETE FROM suppliers; DELETE FROM users;"
