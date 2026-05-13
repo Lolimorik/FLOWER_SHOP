@@ -1,0 +1,16 @@
+suppliers ──1───M── flowers ──1───M── order_items ──M───1── orders
+                 │                                         │
+                 M                                         M
+                 │                                         │
+                 1                                         1
+                 │                                         │
+             supplies                                  customers
+                 
+                 
+florists ──1───M── work_schedules
+   │
+   M
+   │
+   1
+   │
+ orders
